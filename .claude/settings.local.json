@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ollama ps *)",
+      "Bash(ollama stop *)"
+    ]
+  }
+}
